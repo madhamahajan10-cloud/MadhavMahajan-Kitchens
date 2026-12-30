@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kora Spaces — Website Concept by Madhav Mahajan</title>
+  <meta name="description" content="A fictional interiors demo brand website concept created by Madhav Mahajan to demonstrate layout, mobile usability, and a WhatsApp-ready inquiry flow." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top authorship & demo notice -->
+  <div class="demo-bar" role="region" aria-label="Demo notice">
+    <div class="container demo-bar-inner">
+      <span>Website concept by <strong>Madhav Mahajan</strong> · Fictional demo brand</span>
+      <a href="#design-notes" class="demo-bar-link">About this concept</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Kora Spaces concept home">Kora Spaces <span class="brand-tag">Demo</span></a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#layouts">Concept Layouts</a>
+        <a href="#materials">Specifications</a>
+        <a href="#process">Process</a>
+        <a href="#design-notes">Design Notes</a>
+        <a href="#visit">Inquiry Form</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#visit" class="btn btn-sm">Try Form</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile navigation drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#layouts">Concept Layouts</a>
+        <a href="#materials">Specifications</a>
+        <a href="#process">Process</a>
+        <a href="#design-notes">Design Notes</a>
+        <a href="#visit">Inquiry Form</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Fictional Demo Brand · Interiors Concept</span>
+          <h1>Modular kitchens.</h1>
+          <p>See how a kitchen and interiors studio can present designs, share clear specifications, and guide visitors toward a quote request.</p>
+          <div class="hero-actions">
+            <a href="#visit" class="btn">Try Inquiry Form</a>
+            <a href="#layouts" class="btn btn-outline">Browse Concepts</a>
+          </div>
+          <p class="hero-note">Kora Spaces is a fictional demo brand. Imagery and details on this page are samples.</p>
+        </div>
+        <figure class="hero-figure">
+          <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Sample stock photograph of a bright modern kitchen and living area" />
+          </div>
+          <figcaption class="img-caption">Sample stock image</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Concept Highlights Bar -->
+    <div class="container">
+      <div class="spec-bar" aria-label="Key website sections">
+        <div class="spec-item">
+          <div class="num">Layouts</div>
+          <div class="label">Filterable Gallery</div>
+        </div>
+        <div class="spec-item">
+          <div class="num">Materials</div>
+          <div class="label">Clear Spec Breakdown</div>
+        </div>
+        <div class="spec-item">
+          <div class="num">Process</div>
+          <div class="label">Three-Step Flow</div>
+        </div>
+        <div class="spec-item">
+          <div class="num">WhatsApp</div>
+          <div class="label">Ready Inquiry Form</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Concept Gallery -->
+    <section id="layouts" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Concept Gallery</h2>
+          <p>A fictional gallery using stock images to show how a studio can organize kitchen and wardrobe layouts without visual clutter.</p>
+        </div>
+
+        <div class="tabs" role="group" aria-label="Filter concept layouts">
+          <button type="button" class="tab-btn active" aria-pressed="true" data-filter="all">All Concepts</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="kitchen">Kitchens</button>
+          <button type="button" class="tab-btn" aria-pressed="false" data-filter="wardrobe">Wardrobes</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="kitchen">
+            <div class="project-img">
+              <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80" alt="Sample stock photograph of a parallel kitchen layout with light cabinetry" />
+            </div>
+            <div class="project-meta">
+              <h3>Parallel Kitchen</h3>
+              <span>Concept · Matte Finish</span>
+            </div>
+            <p class="project-desc">Two opposing counters keep prep, cooking, and washing within easy reach in narrower rooms.</p>
+          </article>
+
+          <article class="project-card" data-category="kitchen">
+            <div class="project-img">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Sample stock photograph of a contemporary kitchen counter and open shelves" />
+            </div>
+            <div class="project-meta">
+              <h3>Island Kitchen</h3>
+              <span>Concept · Veneer &amp; Stone</span>
+            </div>
+            <p class="project-desc">An open central counter pairs casual seating with generous under-counter storage for larger layouts.</p>
+          </article>
+
+          <article class="project-card" data-category="wardrobe">
+            <div class="project-img">
+              <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=1200&q=80" alt="Sample stock photograph of a built-in wardrobe and dressing area" />
+            </div>
+            <div class="project-meta">
+              <h3>Built-in Wardrobe</h3>
+              <span>Concept · Sliding Doors</span>
+            </div>
+            <p class="project-desc">Floor-to-ceiling storage with sliding panels designed to maximize bedroom floor space.</p>
+          </article>
+
+          <article class="project-card" data-category="kitchen">
+            <div class="project-img">
+              <img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=1200&q=80" alt="Sample stock photograph of an L-shaped kitchen with neutral cabinetry" />
+            </div>
+            <div class="project-meta">
+              <h3>L-Shape Kitchen</h3>
+              <span>Concept · Laminate</span>
+            </div>
+            <p class="project-desc">A balanced corner layout that leaves the center open for movement and natural light.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specifications -->
+    <section id="materials" class="block">
+      <div class="container materials-grid">
+        <div>
+          <span class="eyebrow">Sample Specifications</span>
+          <h2 class="materials-heading">Clear answers before the first call.</h2>
+          <p class="materials-lead">This section illustrates how an interiors business can lay out its materials and build standards in plain language.</p>
+        </div>
+        <div>
+          <div class="material-row">
+            <strong>Carcass</strong>
+            <p>A dedicated space to list the core board types used across dry and wet kitchen zones.</p>
+          </div>
+          <div class="material-row">
+            <strong>Hardware</strong>
+            <p>An overview of hinge, drawer channel, and lift-up system options offered by the studio.</p>
+          </div>
+          <div class="material-row">
+            <strong>Finishes</strong>
+            <p>A quick summary of available shutter surfaces such as matte laminate, acrylic, PU, or veneer.</p>
+          </div>
+          <div class="material-row">
+            <strong>Edge Banding</strong>
+            <p>Details on edge finishing and sealing methods that affect day-to-day durability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>Typical Process</h2>
+          <p>A simple three-step outline showing how a visitor moves from inquiry to installation.</p>
+        </div>
+        <div class="process-list">
+          <div class="process-step">
+            <div class="step-no">01</div>
+            <h3>Measurement &amp; Estimate</h3>
+            <p>Site measurements, layout review, and a clear written quote covering scope and finishes.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-no">02</div>
+            <h3>Design &amp; Production</h3>
+            <p>Drawings and material samples are approved before cabinetry moves into production.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-no">03</div>
+            <h3>Delivery &amp; Fitting</h3>
+            <p>Modules are delivered, fitted on site, and checked together before final handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Notes -->
+    <section id="design-notes" class="block">
+      <div class="container materials-grid">
+        <div>
+          <span class="eyebrow">Concept Breakdown · Madhav Mahajan</span>
+          <h2 class="materials-heading">Why this page is structured this way.</h2>
+          <p class="materials-lead">Created as a web-design concept to demonstrate how a local interiors brand can turn phone visitors into clear inquiries without a heavy or cluttered site.</p>
+        </div>
+        <div>
+          <div class="material-row">
+            <strong>Visual Tone</strong>
+            <p>Warm neutral tones, editorial serif headings, and thin dividers keep attention on the imagery.</p>
+          </div>
+          <div class="material-row">
+            <strong>Mobile Filtering</strong>
+            <p>Category tabs let visitors switch between kitchens and wardrobes quickly on smaller screens.</p>
+          </div>
+          <div class="material-row">
+            <strong>Inquiry Flow</strong>
+            <p>The form validates key fields and prepares a clean WhatsApp message once a live number is connected.</p>
+          </div>
+          <div class="material-row">
+            <strong>Honest Demo</strong>
+            <p>No fabricated reviews, fake addresses, or unverified brand claims—only a clean concept ready to tailor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiry -->
+    <section id="visit" class="block block-last">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Interactive Demo Form</span>
+          <h2 class="contact-heading">Test the quote inquiry flow.</h2>
+          <p>Submit the form to see a preview of the formatted message. Because this is a demo without a live WhatsApp number, nothing is sent.</p>
+
+          <div class="contact-detail">
+            <strong>Studio Address</strong>
+            Not listed — fictional demo brand
+          </div>
+          <div class="contact-detail">
+            <strong>Phone &amp; WhatsApp</strong>
+            Not configured in demo mode
+          </div>
+          <div class="contact-detail">
+            <strong>Hours</strong>
+            Not listed — fictional demo brand
+          </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Rohan Malhotra" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. +91 98XXX XXXXX" required autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="location">Area / City</label>
+              <input type="text" id="location" name="location" placeholder="e.g. South Delhi" required />
+            </div>
+            <div>
+              <label for="scope">Project Type</label>
+              <select id="scope" name="scope">
+                <option value="Modular Kitchen">Modular Kitchen</option>
+                <option value="Kitchen + Wardrobes">Kitchen + Wardrobes</option>
+                <option value="Full Home Interiors">Full Home Interiors</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="notes">Brief Notes (Optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Approximate room size, layout preference, or timeline..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Preview Inquiry Message</button>
+          </div>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Website concept by Madhav Mahajan</strong> · Fictional demo brand (<em>Kora Spaces</em>).
+      </div>
+      <div>Sample stock imagery used for layout demonstration.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
